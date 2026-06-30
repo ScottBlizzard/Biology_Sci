@@ -1,0 +1,5 @@
+*
+!.gitignore
+!.gitattributes
+!PPT_GPTPro_package/
+!PPT_GPTPro_package/**

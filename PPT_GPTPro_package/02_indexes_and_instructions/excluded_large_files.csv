@@ -1,0 +1,7 @@
+﻿block,module,original_path,extension,MB,bytes,reason
+05_omics_18-24,18 转录组测序分析,实验记录word版本/18 转录组测序分析/report(1)(2)/result/mRNA/4_Structure/SNP/snp.xlsx,.xlsx,115.747,121369455,xlsx 超过 30MB，属于大型组学/中间结果表，只记录路径，不放入 GPT Pro 初稿资料包
+05_omics_18-24,18 转录组测序分析,实验记录word版本/18 转录组测序分析/report(1)(2)/result/mRNA/6_Exon_diff/A_vs_B/A_vs_B.DEXSeqResults.txt,.txt,44.482,46642665,txt 超过 5MB，属于大型组学/中间结果表，只记录路径，不放入 GPT Pro 初稿资料包
+05_omics_18-24,18 转录组测序分析,实验记录word版本/18 转录组测序分析/report(1)(2)/result/mRNA/6_Exon_diff/A_vs_C/A_vs_C.DEXSeqResults.txt,.txt,44.848,47026715,txt 超过 5MB，属于大型组学/中间结果表，只记录路径，不放入 GPT Pro 初稿资料包
+05_omics_18-24,19 GO,实验记录word版本/19 GO/report/report/result/mRNA/4_Structure/SNP/snp.xlsx,.xlsx,115.747,121369455,xlsx 超过 30MB，属于大型组学/中间结果表，只记录路径，不放入 GPT Pro 初稿资料包
+05_omics_18-24,19 GO,实验记录word版本/19 GO/report/report/result/mRNA/6_Exon_diff/A_vs_B/A_vs_B.DEXSeqResults.txt,.txt,44.482,46642665,txt 超过 5MB，属于大型组学/中间结果表，只记录路径，不放入 GPT Pro 初稿资料包
+05_omics_18-24,19 GO,实验记录word版本/19 GO/report/report/result/mRNA/6_Exon_diff/A_vs_C/A_vs_C.DEXSeqResults.txt,.txt,44.848,47026715,txt 超过 5MB，属于大型组学/中间结果表，只记录路径，不放入 GPT Pro 初稿资料包

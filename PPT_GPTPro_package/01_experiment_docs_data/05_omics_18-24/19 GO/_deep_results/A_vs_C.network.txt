@@ -1,0 +1,16 @@
+Node1	Node2	Score
+noxa1	noxo1b	0.98
+noxa1	nox1	0.99
+ch25hl2	cyp7a1	0.953
+rsad2	isg15	0.981
+col9a2	col2a1a	0.996
+col9a2	col9a3	0.998
+trim63a	fbxo32	0.994
+nfkbiab	arl5c	0.962
+cga	pomca	0.981
+cxcr4b	cxcl12b	0.985
+noxo1b	nox1	0.959
+ccl19b	ccl20b	0.953
+ccl19b	ccr9a	0.954
+col9a3	col2a1a	0.997
+noxa1	si:ch211-1f22.2	0.961
